@@ -1,0 +1,6 @@
+{
+  "name": "PAC SOULS",
+  "description": "A retro 1980s dark fantasy arcade maze game with Soulslike dodge, parry, Estus healing, six distinct enemies, six handcrafted dungeon stages, and persistent relics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
